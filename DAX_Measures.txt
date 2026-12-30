@@ -1,0 +1,55 @@
+Instacart Power BI Project - DAX Measures
+==========================================
+
+1. Total Orders
+---------------
+Total Orders =
+DISTINCTCOUNT(Fact_Order_Items[order_id])
+
+
+2. Total Customers
+------------------
+Total Customers =
+DISTINCTCOUNT(Dim_Orders[user_id])
+
+
+3. Total Products
+-----------------
+Total Products =
+DISTINCTCOUNT(Dim_Products[product_id])
+
+
+4. Total Order Items
+--------------------
+Total Order Items =
+COUNTROWS(Fact_Order_Items)
+
+
+5. Total Reordered Items
+------------------------
+Total Reordered Items =
+SUM(Fact_Order_Items[reordered])
+
+
+6. Reorder Rate %
+-----------------
+Reorder Rate % =
+DIVIDE([Total Reordered Items], [Total Order Items], 0)
+
+
+7. Average Basket Size
+----------------------
+Average Basket Size =
+DIVIDE([Total Order Items], [Total Orders], 0)
+
+
+8. Orders per Customer
+----------------------
+Orders per Customer =
+DIVIDE([Total Orders], [Total Customers], 0)
+
+
+9. Non-Reordered Items
+----------------------
+Non-Reordered Items =
+[Total Order Items] - [Total Reordered Items]
