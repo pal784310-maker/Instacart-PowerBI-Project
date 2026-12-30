@@ -1,38 +1,79 @@
-# Instacart Power BI Project
+# Instacart Market Basket Analysis – Power BI Project
 
 ## Project Overview
-An interactive Power BI dashboard project based on the Instacart Market Basket Analysis dataset.
 
-## Tools Used
+This project is an interactive Power BI dashboard built using the Instacart Market Basket Analysis dataset.
+
+The main objective is to analyze customer purchasing behavior, product performance, reorder patterns, and order trends through interactive visualizations.
+
+## Tools & Technologies
+
 - Microsoft Power BI
-- DAX
+- DAX (Data Analysis Expressions)
 - Data Modeling
 - Data Visualization
 
 ## Dashboard Pages
-1. Executive Overview
-2. Customer Analysis
-3. Product & Department Analysis
-4. Reorder Analysis
-5. Time & Basket Analysis
 
-## Key Metrics
+### 1. Executive Overview
+Provides a high-level summary of orders, customers, products, and reorder performance.
+
+### 2. Customer Analysis
+Analyzes customer ordering behavior and purchasing patterns.
+
+### 3. Product & Department Analysis
+Explores product performance, department distribution, and reorder trends.
+
+### 4. Reorder Analysis
+Examines reordered and non-reordered items and product reorder rates.
+
+### 5. Time & Basket Analysis
+Analyzes ordering patterns by day, hour, and average basket size.
+
+## Dashboard Screenshots
+
+### Executive Overview
+![Executive Overview](Screenshot%202026-12-30%20173318.png)
+
+### Customer Analysis
+![Customer Analysis](Screenshot%202026-12-30%20173336.png)
+
+### Product & Department Analysis
+![Product Analysis](Screenshot%202026-12-30%20173353.png)
+
+### Reorder Analysis
+![Reorder Analysis](Screenshot%202026-12-30%20173407.png)
+
+### Time & Basket Analysis
+![Time & Basket Analysis](Screenshot%202026-12-30%20173419.png)
+
+## Key Performance Indicators (KPIs)
+
 - Total Orders
 - Total Customers
 - Total Products
 - Total Order Items
-- Reorder Rate
+- Total Reordered Items
+- Reorder Rate %
 - Average Basket Size
 - Orders per Customer
 
-## Power BI Project File
+## Power BI Dashboard File
 
-[Download Instacart Power BI Dashboard (.pbix)](https://drive.google.com/file/d/14QKn8Z5z31w6IydrFLIerOAhUOH3NNHU/view?usp=sharing)
+[**Download Power BI Project (.pbix)**](https://drive.google.com/file/d/14QKn8Z5z31w6IydrFLIerOAhUOH3NNHU/view?usp=sharing)
 
 ## DAX Measures
-The repository includes a `DAX_Measures.txt` file containing the DAX formulas used in this project.
 
-## Dataset
-Source: [Instacart Market Basket Analysis – Zenodo](https://zenodo.org/records/2654444)
+The repository includes `DAX_Measures.txt`, containing the DAX formulas used to calculate the project KPIs.
 
-**Note:** This dataset does not contain product prices or revenue. Therefore, this project focuses on order patterns, customer behavior, and reorder analysis.
+## Dataset Source
+
+[Instacart Market Basket Analysis – Zenodo](https://zenodo.org/records/2654444)
+
+## Important Note
+
+The dataset does not contain product prices or revenue information. Therefore, this project focuses on customer behavior, order patterns, product analysis, and reorder performance rather than revenue analysis.
+
+---
+
+**Project Type:** Power BI Data Analytics Portfolio Project
